@@ -1,22 +1,22 @@
-import OfferCard from './components/offerCard.jsx';
-import { creditOffers } from './offers.js';
+import OfferCard from "./components/offerCard.jsx";
+import { creditOffers } from "./offers.js";
 
-function HomeOffer (){
+function HomeOffer() {
     return (
         <>
-        <div className='cardContainer'>
-            <div className='cards'>
-      {creditOffers.map((offer) => ( <OfferCard offer={offer} key={offer.id}/>
-            ))}
+            <h1 className="title">
+                <img src="/debit-card.png" alt="" id="logo"/>
+                Comparez vos opportunités
+            </h1>
+            <div className="cardContainer">
+                <div className="cards">
+                    {creditOffers.map((offer) => (
+                        <OfferCard offer={offer} key={offer.id} />
+                    ))}
+                </div>
+                <div className="details"></div>
             </div>
-            <div className='details'>
-
-            </div>
-        </div>
-        
-            </>
-        
-
+        </>
     );
 }
-export default HomeOffer
+export default HomeOffer;
