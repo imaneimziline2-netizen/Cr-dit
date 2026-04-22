@@ -5,7 +5,7 @@ function HomeOffer() {
     return (
         <>
             <h1 className="title">
-                <img src="/debit-card.png" alt="" id="logo"/>
+                <img src="/debit-card.png" alt="" id="logo" />
                 Comparez vos opportunités
             </h1>
             <div className="cardContainer">
@@ -14,7 +14,12 @@ function HomeOffer() {
                         <OfferCard offer={offer} key={offer.id} />
                     ))}
                 </div>
-                <div className="details"></div>
+                <div className="details" id="details">
+                    {creditOffers.map((offer, ndx) => (
+                        <p 
+                        key={ndx}></p>
+                    ))}
+                </div>
             </div>
         </>
     );

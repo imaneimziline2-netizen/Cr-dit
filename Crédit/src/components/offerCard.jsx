@@ -1,5 +1,7 @@
 export default function OfferCard({ offer }) {
-    console.log(offer);
+    const showDetails = () => {
+        const detailsContainer = document.getElementById("details");
+    };
 
     return (
         <>
@@ -7,21 +9,23 @@ export default function OfferCard({ offer }) {
                 <img src="bank.png" alt="" className="j" />
                 <h3 className="bankName">{offer.provider}</h3>
                 <div className="tauxFixe">
-                    <span className="rate">{offer.taux}</span>
+                    <span className="rate">{offer.taux} %</span>
                     <span className="label">Taux fixe</span>
                 </div>
                 <div className="detail">
                     <div className="row">
                         <p> Montant Total </p>
-                        <p className="bold"> {offer.montonTotal}</p>
+                        <p className="bold"> {offer.montonTotal} $</p>
                     </div>
                     <div className="row">
-                        <p> Mensualités estimées </p>
-                        <p className="bold"> {offer.mensualités} </p>
+                        <p> Durée Annuelle </p>
+                        <p className="bold"> {offer.duréeAnnuelle} ans</p>
                     </div>
                 </div>
 
-                <button className="btnSelect">VOIR LES DÉTAILS</button>
+                <button className="btnSelect" onClick={showDetails}>
+                    VOIR LES DÉTAILS
+                </button>
             </div>
         </>
     );

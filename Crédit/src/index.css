@@ -7,7 +7,7 @@ body {
 .title {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 15pxf;
     margin-left: 40px;
 }
 #logo {
