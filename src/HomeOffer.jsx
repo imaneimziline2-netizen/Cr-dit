@@ -30,6 +30,7 @@ function HomeOffer() {
             </div>
         </>
     );
+    
 }
 export default HomeOffer;
 //
