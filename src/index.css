@@ -15,7 +15,6 @@ body {
     padding: 20px;
 }
 
-/* Header Section */
 .title {
     display: flex;
     align-items: center;
@@ -28,7 +27,6 @@ body {
     width: 40px;
 }
 
-/* Main Layout */
 .cardContainer {
     display: flex;
     justify-content: center;
@@ -37,7 +35,6 @@ body {
     align-items: flex-start;
 }
 
-/* Section d l-cards li 3la l-isir */
 .cards {
     display: flex;
     flex-direction: column;
@@ -45,7 +42,6 @@ body {
     gap: 20px;
 }
 
-/* Card Style */
 .card {
     background: var(--bg-card);
     border-radius: 20px;
@@ -55,12 +51,7 @@ body {
     transition: all 0.3s ease;
 }
 
-.card.selected {
-    border: 2px solid var(--primary-color);
-    box-shadow: 0 0 15px rgba(79, 57, 246, 0.2);
-}
 
-/* Bank Details inside Card */
 .icon {
     background-color: #f1f5f9;
     padding: 10px;
@@ -108,7 +99,7 @@ body {
     font-weight: 700;
 }
 
-/* Button Style */
+
 .btnSelect {
     width: 100%;
     background: #f9fafb;
@@ -124,7 +115,7 @@ body {
     margin-top: 15px;
 }
 
-/* --- Section INFO (L-partie d l-détails li dertiha dakhil l-card) --- */
+
 
 .info {
     margin-top: 25px;
